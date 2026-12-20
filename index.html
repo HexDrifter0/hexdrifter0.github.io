@@ -39,7 +39,7 @@ nav a{text-decoration:none;font-size:15px;color:var(--soft)}nav a:hover{color:#f
 .btn-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #474c55}.btn-line:hover{box-shadow:inset 0 0 0 1.5px #8a8f98}
 
 .hero{background:var(--ink);color:#fff;padding:76px 0 84px}
-.hero h1{font-size:clamp(38px,6.4vw,68px);max-width:17ch}
+.hero h1{font-size:clamp(34px,6.4vw,68px);overflow-wrap:break-word;max-width:17ch}
 .hero .lead{font-size:clamp(17px,2.1vw,20px);max-width:56ch;color:var(--soft);margin:22px 0 32px}
 .hero .row{display:flex;gap:12px;flex-wrap:wrap}
 .when{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:52px;border:1px solid #2b2f37;border-radius:14px;overflow:hidden}
@@ -123,7 +123,7 @@ input:focus,textarea:focus,select:focus{outline:2px solid var(--acc);outline-off
 .full{grid-column:1/-1}textarea{min-height:110px;resize:vertical}
 .legal{font-size:14px;color:#a3a7ad;line-height:1.5}
 .legal input{width:auto;margin-right:8px;vertical-align:-2px}
-#ok{display:none;margin-top:16px;color:var(--acc);font-weight:600}
+#ok{display:block;min-height:1px;margin-top:16px;color:var(--acc);font-weight:600}
 footer{background:var(--ink);color:#8e939a;font-size:14px;padding:26px 0 34px;border-top:1px solid #262a31}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 :focus-visible{outline:2px solid var(--acc);outline-offset:2px}
@@ -164,7 +164,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div class="panel dark"><h3>Lo que no hago</h3><ul class="nots">
 <li>Tiendas online con cientos de productos.</li>
 <li>Apps para el móvil.</li>
-<li>Prometer "el primero en Google". Nadie puede prometerlo en serio.</li>
+<li>Prometer "el primero en Google". Eso depende de muchas cosas.</li>
 <li>Cuotas escondidas o permanencias.</li>
 </ul></div>
 </div>
@@ -211,12 +211,12 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <li><b>Ayuda con tu ficha</b> de Google.</li>
 </ul></div>
 </div>
-<p class="compare">Para comparar: una agencia suele pedir <b>entre 400 y 900 €</b> por una web así. Con Wix o similares la montas tú y pagas <b>unos 15–35 € al mes</b> mientras la tengas. El dominio cuesta unos 10–15 € al año y va a tu nombre.</p>
+<p class="compare">Para comparar, como referencia: con Wix o similares la montas tú y pagas una cuota cada mes mientras la tengas. El dominio cuesta unos 10–15 € al año y va a tu nombre.</p>
 </div></section>
 
 <section id="quien" style="padding-top:0"><div class="wrap">
 <h2>Quién está detrás</h2>
-<p class="sub">Soy HexDrifter, desarrollador del sur de Madrid. Además de webs para negocios, construyo y mantengo software que usa gente real. Así trabajo también en tu web: probado, seguro y sin atajos.</p>
+<p class="sub">Soy HexDrifter, desarrollador del sur de Madrid. Además de webs para negocios, construyo y mantengo mis propios proyectos de software. Con el mismo cuidado hago tu web: la pruebo en varios móviles antes de entregarla.</p>
 <div class="about">
 <a class="proj" href="https://hexguard.pages.dev/"><h3>Hexguard</h3><p>Bot de seguridad para Discord que protege servidores frente a ataques y los ayuda a recuperarse.</p><span>Ver Hexguard</span></a>
 <a class="proj" href="https://hexdrifter0.github.io/siege-institute/"><h3>Siege Institute</h3><p>Plataforma web para jugadores de Rainbow Six Siege, con cuentas de usuario y guías, en español e inglés.</p><span>Ver Siege Institute</span></a>
@@ -236,7 +236,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <details><summary>¿Por qué cuesta eso y no menos?</summary><p>Porque está hecha a medida para tu negocio: preparo las fotos y los textos, la publico, la enlazo en tu ficha de Google y la pruebo en varios móviles. Una plantilla barata te la montas tú y la pagas cada mes para siempre.</p></details>
 <details><summary>¿De qué depende el precio exacto?</summary><p>Del contenido: una carta larga, muchos servicios o varias secciones llevan más trabajo que una web sencilla. Te digo el precio cerrado en la primera conversación.</p></details>
 <details><summary>¿Tengo que pagarlo todo de golpe?</summary><p>No. La mitad al empezar y la otra mitad cuando la ves terminada.</p></details>
-<details><summary>¿Hay cuotas obligatorias?</summary><p>No. El alojamiento no tiene coste para una web como la tuya. Solo pagas el dominio, unos 10–15 € al año. El mantenimiento es opcional.</p></details>
+<details><summary>¿Hay cuotas obligatorias?</summary><p>No. Hoy el alojamiento no tiene coste para una web como la tuya. Solo pagas el dominio, unos 10–15 € al año. El mantenimiento es opcional.</p></details>
 <details><summary>¿De quién es el dominio?</summary><p>Tuyo. Se registra a tu nombre y, si algún día cambias de proveedor, te lo llevas.</p></details>
 <details><summary>¿Cuánto tarda?</summary><p>La demo, unos 3 días. La web terminada, normalmente entre 7 y 10 días desde que tengo tus fotos y textos.</p></details>
 <details><summary>¿Y si quiero cambiar algo después?</summary><p>Con el mantenimiento, los cambios pequeños van incluidos. Sin él, me escribes y te digo el precio antes de hacer nada.</p></details>
@@ -256,8 +256,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div><label for="c">Teléfono o email</label><input id="c" name="contacto" required></div>
 <div><label for="t">Tipo de negocio</label><select id="t" name="tipo"><option>Bar o restaurante</option><option>Peluquería o estética</option><option>Taller</option><option>Tienda o comercio</option><option>Otro</option></select></div>
 <div class="full"><label for="m">¿Algo que quieras contarme? (opcional)</label><textarea id="m" name="mensaje"></textarea></div>
-<div class="full legal"><label style="color:inherit"><input type="checkbox" required>Acepto que uses estos datos solo para responderme sobre mi web. No se comparten con nadie y puedo pedir que se borren cuando quiera.</label></div>
-<div class="full"><button class="btn btn-acc" type="submit">Enviar</button><p id="ok" role="status">Recibido. Te escribo en menos de 24 horas.</p></div>
+<div class="full legal"><label style="color:inherit"><input type="checkbox" name="consentimiento" value="si" required>Acepto que uses estos datos solo para responderme sobre mi web. No se comparten con nadie y puedo pedir que se borren cuando quiera.</label></div>
+<div class="full"><button class="btn btn-acc" type="submit">Enviar</button><p id="ok" role="status" aria-live="polite"></p></div>
 </form>
 </div></section>
 </main>
@@ -265,8 +265,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <footer><div class="wrap"><span>© 2026 HexDrifter · Webs a medida para negocios del sur de Madrid</span><span>Los datos del formulario se usan solo para responderte.</span></div></footer>
 <script>
 document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=f.querySelector('button');b.disabled=true;b.textContent='Enviando…';
-try{const ac=new AbortController();setTimeout(()=>ac.abort(),15000);const r=await fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f),signal:ac.signal});const j=await r.json();if(j.success==='true'||j.success===true){f.reset();document.getElementById('ok').style.display='block';b.textContent='Enviado'}else throw 0}
-catch(_){b.disabled=false;b.textContent='Enviar';alert('No se ha podido enviar. Prueba otra vez en un momento.')}});
+try{const ac=new AbortController();setTimeout(()=>ac.abort(),15000);const r=await fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f),signal:ac.signal});const j=await r.json();if(j.success==='true'||j.success===true){f.reset();document.getElementById('ok').textContent='Recibido. Te escribo en menos de 24 horas.';b.textContent='Enviado'}else throw 0}
+catch(_){b.disabled=false;b.textContent='Enviar';document.getElementById('ok').textContent='No se ha podido enviar. Prueba otra vez en un momento.'}});
 </script>
 </body>
 </html>
