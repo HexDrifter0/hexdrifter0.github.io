@@ -256,13 +256,13 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div><label for="c">Teléfono o email</label><input id="c" name="contacto" required></div>
 <div><label for="t">Tipo de negocio</label><select id="t" name="tipo"><option>Bar o restaurante</option><option>Peluquería o estética</option><option>Taller</option><option>Tienda o comercio</option><option>Otro</option></select></div>
 <div class="full"><label for="m">¿Algo que quieras contarme? (opcional)</label><textarea id="m" name="mensaje"></textarea></div>
-<div class="full legal"><label style="color:inherit"><input type="checkbox" name="consentimiento" value="si" required>Acepto que uses estos datos solo para responderme sobre mi web. No se comparten con nadie y puedo pedir que se borren cuando quiera.</label></div>
+<div class="full legal"><label style="color:inherit"><input type="checkbox" name="consentimiento" value="si" required>Acepto que uses estos datos solo para responderme sobre mi web. No se comparten con nadie y puedo pedir que se borren cuando quiera. <a href="privacidad.html">Más información</a>.</label></div>
 <div class="full"><button class="btn btn-acc" type="submit">Enviar</button><p id="ok" role="status" aria-live="polite"></p></div>
 </form>
 </div></section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 HexDrifter · Webs a medida para negocios del sur de Madrid</span><span>Los datos del formulario se usan solo para responderte.</span></div></footer>
+<footer><div class="wrap"><span>© 2026 HexDrifter · Webs a medida para negocios del sur de Madrid</span><span>Los datos del formulario se usan solo para responderte. <a href="privacidad.html">Aviso legal y privacidad</a></span></div></footer>
 <script>
 document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=f.querySelector('button');b.disabled=true;b.textContent='Enviando…';
 try{const ac=new AbortController();setTimeout(()=>ac.abort(),15000);const r=await fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f),signal:ac.signal});const j=await r.json();if(j.success==='true'||j.success===true){f.reset();document.getElementById('ok').textContent='Recibido. Te escribo en menos de 24 horas.';b.textContent='Enviado'}else throw 0}
