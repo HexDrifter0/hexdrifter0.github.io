@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>HexDrifter · Webs para negocios locales de Madrid sur</title>
+<meta name="description" content="Webs rápidas y a medida para bares, peluquerías, talleres y comercios de Madrid sur. Demo gratis con tus datos, desde 200 € + IVA y mantenimiento opcional.">
+<meta property="og:title" content="HexDrifter · Webs para negocios locales">
+<meta property="og:description" content="Que te encuentren en Google y te elijan a ti. Demo gratis con tus datos, desde 200 € + IVA.">
+<meta property="og:image" content="https://hexdrifter0.github.io/og.png">
+<meta property="og:url" content="https://hexdrifter0.github.io/">
+<meta property="og:type" content="website">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#15171b">
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#15171b;--ink2:#22252b;--bone:#f3efe7;--paper:#faf8f3;--mute:#6b6a66;--line:#e2ddd2;--acc:#e8ff5a;--r:18px}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque",Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+a{color:inherit}
+.wrap{max-width:1080px;margin:0 auto;padding:0 22px}
+header{position:sticky;top:0;z-index:10;background:rgba(21,23,27,.92);backdrop-filter:blur(8px);color:var(--bone)}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.logo{font-family:"Bricolage Grotesque";font-weight:700;font-size:19px;text-decoration:none;display:flex;gap:9px;align-items:center}
+.logo svg{width:22px;height:22px}
+nav a{text-decoration:none;font-size:14px;opacity:.8;margin-left:22px}nav a:hover{opacity:1}
+@media(max-width:640px){nav a:not(.cta-s){display:none}}
+.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:15px 24px;font:600 16px Inter;cursor:pointer;text-decoration:none;transition:transform .15s}
+.btn:active{transform:scale(.97)}
+.btn-acc{background:var(--acc);color:var(--ink)}
+.btn-ghost{background:transparent;color:var(--bone);box-shadow:inset 0 0 0 1.5px rgba(243,239,231,.35)}
+.cta-s{background:var(--acc);color:var(--ink)!important;opacity:1!important;padding:8px 15px;border-radius:999px;font-weight:600}
+.hero{background:var(--ink);color:var(--bone);padding:84px 0 96px}
+.hero h1{font-size:clamp(40px,7vw,76px);max-width:15ch}
+.hero h1 em{font-style:normal;color:var(--acc)}
+.hero p.lead{font-size:clamp(17px,2.2vw,20px);max-width:52ch;color:#cfcac0;margin:24px 0 34px}
+.hero .row{display:flex;gap:12px;flex-wrap:wrap}
+.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:46px;padding-top:26px;border-top:1px solid rgba(243,239,231,.14);font-size:14px;color:#b9b4aa}
+.facts b{display:block;color:var(--bone);font-size:16px}
+section{padding:88px 0}
+.kicker{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin-bottom:12px}
+h2{font-size:clamp(30px,4.4vw,46px);max-width:20ch}
+.sub{color:var(--mute);max-width:56ch;margin:16px 0 0;font-size:17px}
+.problem{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
+@media(max-width:760px){.problem{grid-template-columns:1fr}}
+.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
+.card h3{font-size:21px;margin-bottom:8px}
+.card p{margin:0;color:#45443f}
+.card.dark{background:var(--ink2);color:var(--bone);border-color:var(--ink2)}.card.dark p{color:#cfcac0}
+.card ul{margin:12px 0 0;padding-left:18px;color:#45443f}.card.dark ul{color:#cfcac0}
+.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
+@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:520px){.steps{grid-template-columns:1fr}}
+.step{border-top:2px solid var(--ink);padding-top:16px}
+.step h3{font-size:19px;margin-bottom:6px}.step p{margin:0;color:#45443f;font-size:15px}
+.step span{font:600 13px Inter;color:var(--mute)}
+.work{background:var(--bone)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
+@media(max-width:860px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.grid{grid-template-columns:1fr}}
+.demo{display:block;text-decoration:none;background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
+.demo:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(21,23,27,.12)}
+.demo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#ddd}
+.demo div{padding:14px 16px 16px}.demo b{display:block;font-size:16px}.demo small{color:var(--mute);font-size:14px}
+.note{font-size:14px;color:var(--mute);margin-top:18px}
+.price{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;margin-top:40px}
+@media(max-width:760px){.price{grid-template-columns:1fr}}
+.amount{font-family:"Bricolage Grotesque";font-size:48px;font-weight:700;line-height:1;margin:8px 0 4px}
+.amount small{font:500 16px Inter;color:inherit;opacity:.7}
+details{border-bottom:1px solid var(--line);padding:18px 0}
+summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:22px;line-height:1;color:var(--mute)}
+details[open] summary::after{content:"–"}
+details p{margin:10px 0 0;color:#45443f;max-width:65ch}
+.contact{background:var(--ink);color:var(--bone)}
+.contact .sub{color:#cfcac0}
+form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px;max-width:720px}
+@media(max-width:600px){form{grid-template-columns:1fr}}
+label{font-size:13px;color:#b9b4aa;display:block;margin-bottom:6px}
+input,textarea,select{width:100%;border:1px solid #3a3d44;background:var(--ink2);color:var(--bone);border-radius:12px;padding:13px 14px;font:16px Inter}
+input:focus,textarea:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
+.full{grid-column:1/-1}textarea{min-height:110px;resize:vertical}
+.legal{font-size:13px;color:#9b968c;line-height:1.5}
+.legal input{width:auto;margin-right:8px;vertical-align:-2px}
+#ok{display:none;margin-top:18px;color:var(--acc);font-weight:600}
+footer{background:var(--ink);color:#8d8981;font-size:13px;padding:26px 0 34px;border-top:1px solid rgba(243,239,231,.1)}
+footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
+</style>
+</head>
+<body>
+<header><div class="wrap">
+<a class="logo" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="#e8ff5a" stroke-width="2"><path d="M12 2l8.66 5v10L12 22l-8.66-5V7z"/></svg>HexDrifter</a>
+<nav><a href="#trabajos">Demos</a><a href="#precio">Precio</a><a href="#faq">Dudas</a><a class="cta-s" href="#contacto">Pide tu demo</a></nav>
+</div></header>
+
+<main>
+<section class="hero"><div class="wrap">
+<h1>Webs para negocios de Madrid sur que <em>quieren más clientes</em>.</h1>
+<p class="lead">Bares, peluquerías, talleres y comercios. Te preparo una demo gratis con los datos de tu negocio y, si te gusta, la publico. Sin plantillas genéricas y sin letra pequeña.</p>
+<div class="row"><a class="btn btn-acc" href="#contacto">Quiero mi demo gratis →</a><a class="btn btn-ghost" href="#trabajos">Ver ejemplos</a></div>
+<div class="facts"><div><b>Desde 200 € + IVA</b>pago único</div><div><b>Demo gratis</b>antes de decidir nada</div><div><b>Pinto, Getafe, Valdemoro, Aranjuez…</b>y alrededores</div></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="kicker">El problema</div>
+<h2>Si no tienes web, te buscan y encuentran a otro.</h2>
+<p class="sub">La mayoría de la gente mira el móvil antes de ir a un sitio nuevo. Una ficha de Google sola no cuenta lo que te hace diferente.</p>
+<div class="problem">
+<div class="card"><h3>Hoy</h3><p>Solo una ficha de Maps, algunas fotos de clientes y, como mucho, un Facebook sin actualizar.</p></div>
+<div class="card dark"><h3>Con tu web</h3><ul><li>Tu carta o tus servicios bien presentados</li><li>Horario con "abierto ahora" y botón para llamar o llegar</li><li>Rápida en el móvil y lista para salir en Google</li></ul></div>
+</div>
+</div></section>
+
+<section style="padding-top:0"><div class="wrap">
+<div class="kicker">Cómo funciona</div>
+<h2>Cuatro pasos, y tú solo decides al final.</h2>
+<div class="steps">
+<div class="step"><span>01</span><h3>Hablamos</h3><p>Me paso por tu local o me escribes. Diez minutos bastan.</p></div>
+<div class="step"><span>02</span><h3>Demo gratis</h3><p>Monto una versión con tus datos públicos para que la veas en tu móvil.</p></div>
+<div class="step"><span>03</span><h3>Ajustamos</h3><p>Ponemos tus fotos, tus textos y lo que quieras destacar.</p></div>
+<div class="step"><span>04</span><h3>Publicamos</h3><p>Con tu dominio a tu nombre. La web es tuya.</p></div>
+</div>
+</div></section>
+
+<section class="work" id="trabajos"><div class="wrap">
+<div class="kicker">Demos</div>
+<h2>Así quedan algunas propuestas.</h2>
+<p class="sub">Cada negocio tiene su propio estilo. Pulsa en cualquiera para verla en directo.</p>
+<div class="grid">
+<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/el-roble-aranjuez.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/roble-hero.webp" alt="Demo de web para un bar restaurante"><div><b>Bar restaurante</b><small>Aranjuez</small></div></a>
+<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/confiteria-el-valle-getafe.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/valle-hero.webp" alt="Demo de web para una confitería"><div><b>Confitería</b><small>Getafe</small></div></a>
+<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/amanda-bernal-pinto.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/amanda-hero.webp" alt="Demo de web para una peluquería"><div><b>Peluquería</b><small>Pinto</small></div></a>
+<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/estetica-glaucia-sans.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/glaucia-hero.webp" alt="Demo de web para un centro de estética"><div><b>Centro de estética</b><small>San Martín de la Vega</small></div></a>
+<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/talleres-miguel-pinto.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/miguel-hero.webp" alt="Demo de web para un taller de chapa y pintura"><div><b>Chapa y pintura</b><small>Pinto</small></div></a>
+<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/oh-la-lau.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/ohlalau-hero.webp" alt="Demo de web para una pastelería"><div><b>Pastelería y cafetería</b><small>San Martín de la Vega</small></div></a>
+</div>
+<p class="note">Son propuestas de ejemplo preparadas con datos públicos, no webs oficiales ni clientes. <a href="https://hexdrifter0.github.io/demos-san-martin/">Ver todas las demos</a></p>
+</div></section>
+
+<section id="precio"><div class="wrap">
+<div class="kicker">Precio</div>
+<h2>Claro desde el principio.</h2>
+<div class="price">
+<div class="card dark"><h3>Tu web</h3><div class="amount">desde 200 € <small>+ IVA</small></div><p>Pago único. El precio final depende de lo que necesites, y lo sabes antes de empezar.</p><ul><li>Diseño propio para tu negocio, no una plantilla</li><li>Carta, servicios, horario, mapa y botones de contacto</li><li>Adaptada al móvil y preparada para Google</li><li>Dominio y web a tu nombre</li></ul></div>
+<div class="card"><h3>Mantenimiento</h3><div class="amount">20 € <small>/ mes</small></div><p>Opcional, mes a mes y sin permanencia.</p><ul><li>Web siempre online</li><li>Cambios pequeños en 48 h: horarios, precios, fotos, carta</li><li>Cuidado de tu ficha de Google</li></ul></div>
+</div>
+</div></section>
+
+<section id="faq" style="padding-top:0"><div class="wrap">
+<div class="kicker">Dudas</div>
+<h2>Lo que suelen preguntar.</h2>
+<div style="margin-top:28px;max-width:760px">
+<details><summary>¿La demo me compromete a algo?</summary><p>No. La demo es gratis. Si no te convence, no pasa nada.</p></details>
+<details><summary>¿De quién es el dominio?</summary><p>Tuyo. Se registra a tu nombre (cuesta unos 10–15 € al año) y, si algún día cambias de proveedor, te lo llevas.</p></details>
+<details><summary>¿Dónde se aloja la web?</summary><p>En un alojamiento rápido y fiable. Para una web como la tuya normalmente no hay que pagar hosting aparte.</p></details>
+<details><summary>¿Y si quiero cambiar algo después?</summary><p>Con el mantenimiento, los cambios pequeños van incluidos. Sin él, me escribes y te digo el precio antes de hacer nada.</p></details>
+<details><summary>¿Cuánto tarda?</summary><p>Normalmente unos pocos días desde que tengo tus fotos y textos.</p></details>
+</div>
+</div></section>
+
+<section class="contact" id="contacto"><div class="wrap">
+<div class="kicker" style="color:#9b968c">Contacto</div>
+<h2>Pide tu demo gratis.</h2>
+<p class="sub">Dime cómo se llama tu negocio y te preparo una propuesta. Te respondo en menos de 24 horas.</p>
+<!-- WhatsApp Business: añadir aquí el botón cuando haya número -->
+<form id="f" action="https://formsubmit.co/ajax/marcos238gn@gmail.com" method="POST">
+<input type="hidden" name="_subject" value="Nueva solicitud de demo · HexDrifter">
+<input type="hidden" name="_template" value="table">
+<input type="checkbox" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<div><label for="n">Tu nombre</label><input id="n" name="nombre" required autocomplete="name"></div>
+<div><label for="b">Negocio</label><input id="b" name="negocio" required placeholder="Nombre y pueblo"></div>
+<div><label for="c">Teléfono o email</label><input id="c" name="contacto" required></div>
+<div><label for="t">Tipo de negocio</label><select id="t" name="tipo"><option>Bar o restaurante</option><option>Peluquería o estética</option><option>Taller</option><option>Tienda o comercio</option><option>Otro</option></select></div>
+<div class="full"><label for="m">¿Algo que quieras contarme? (opcional)</label><textarea id="m" name="mensaje"></textarea></div>
+<div class="full legal"><label style="color:inherit"><input type="checkbox" required>Acepto que uses estos datos solo para responderme sobre mi web. No se comparten con nadie y puedes pedir que se borren cuando quieras.</label></div>
+<div class="full"><button class="btn btn-acc" type="submit">Enviar →</button><p id="ok">¡Recibido! Te escribo en menos de 24 horas.</p></div>
+</form>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 HexDrifter · Webs para negocios locales · Madrid sur</span><span>Los datos del formulario se usan solo para responderte.</span></div></footer>
+<script>
+document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=f.querySelector('button');b.disabled=true;b.textContent='Enviando…';
+try{const r=await fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)});const j=await r.json();if(j.success==='true'||j.success===true){f.reset();document.getElementById('ok').style.display='block';b.textContent='Enviado ✓'}else throw 0}
+catch(_){b.disabled=false;b.textContent='Enviar →';alert('No se ha podido enviar. Prueba otra vez en un momento.')}});
+</script>
+</body>
+</html>
