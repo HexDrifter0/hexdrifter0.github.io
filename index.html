@@ -3,168 +3,249 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>HexDrifter · Webs para negocios locales de Madrid sur</title>
-<meta name="description" content="Webs rápidas y a medida para bares, peluquerías, talleres y comercios de Madrid sur. Demo gratis con tus datos, desde 200 € + IVA y mantenimiento opcional.">
-<meta property="og:title" content="HexDrifter · Webs para negocios locales">
-<meta property="og:description" content="Que te encuentren en Google y te elijan a ti. Demo gratis con tus datos, desde 200 € + IVA.">
+<title>HexDrifter · Webs a medida para negocios del sur de Madrid</title>
+<meta name="description" content="Webs a medida para bares, peluquerías, talleres y comercios del sur de Madrid. Demo gratis en unos 3 días, web publicada en 7–10 días. Desde 250 € + IVA, pago en dos partes.">
+<meta property="og:title" content="HexDrifter · Webs a medida para negocios del sur de Madrid">
+<meta property="og:description" content="Demo gratis con los datos de tu negocio en unos 3 días. Web publicada en 7–10 días. Desde 250 € + IVA.">
 <meta property="og:image" content="https://hexdrifter0.github.io/og.png">
 <meta property="og:url" content="https://hexdrifter0.github.io/">
 <meta property="og:type" content="website">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="theme-color" content="#15171b">
+<meta name="theme-color" content="#121418">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700&family=Schibsted+Grotesk:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
-:root{--ink:#15171b;--ink2:#22252b;--bone:#f3efe7;--paper:#faf8f3;--mute:#6b6a66;--line:#e2ddd2;--acc:#e8ff5a;--r:18px}
+:root{--ink:#121418;--ink2:#1c1f25;--paper:#f4f5f2;--white:#fff;--mute:#5d6168;--soft:#c9ccd1;--line:#dcdfda;--acc:#d6ff3d}
 *{box-sizing:border-box}html{scroll-behavior:smooth}
-body{margin:0;font:16px/1.6 Inter,system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
-h1,h2,h3{font-family:"Bricolage Grotesque",Inter,sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0}
+body{margin:0;font:17px/1.6 "Schibsted Grotesk",system-ui,sans-serif;color:var(--ink);background:var(--paper);-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:"Bricolage Grotesque","Schibsted Grotesk",sans-serif;line-height:1.08;letter-spacing:-.02em;margin:0;font-weight:700}
 a{color:inherit}
 .wrap{max-width:1080px;margin:0 auto;padding:0 22px}
-header{position:sticky;top:0;z-index:10;background:rgba(21,23,27,.92);backdrop-filter:blur(8px);color:var(--bone)}
-header .wrap{display:flex;align-items:center;justify-content:space-between;height:60px}
+.skip{position:absolute;left:-999px}.skip:focus{left:12px;top:12px;z-index:99;background:var(--acc);padding:8px 12px;border-radius:8px}
+
+header{position:sticky;top:0;z-index:10;background:var(--ink);color:#fff;border-bottom:1px solid #262a31}
+header .wrap{display:flex;align-items:center;justify-content:space-between;height:62px}
 .logo{font-family:"Bricolage Grotesque";font-weight:700;font-size:19px;text-decoration:none;display:flex;gap:9px;align-items:center}
 .logo svg{width:22px;height:22px}
-nav a{text-decoration:none;font-size:14px;opacity:.8;margin-left:22px}nav a:hover{opacity:1}
-@media(max-width:640px){nav a:not(.cta-s){display:none}}
-.btn{display:inline-flex;align-items:center;gap:8px;border:0;border-radius:999px;padding:15px 24px;font:600 16px Inter;cursor:pointer;text-decoration:none;transition:transform .15s}
+nav{display:flex;align-items:center;gap:22px}
+nav a{text-decoration:none;font-size:15px;color:var(--soft)}nav a:hover{color:#fff}
+@media(max-width:700px){nav a:not(.nav-cta){display:none}}
+.nav-cta{background:var(--acc);color:var(--ink)!important;padding:8px 16px;border-radius:999px;font-weight:600}
+
+.btn{display:inline-flex;align-items:center;justify-content:center;border:0;border-radius:999px;padding:15px 26px;font:600 16px "Schibsted Grotesk",sans-serif;cursor:pointer;text-decoration:none;transition:transform .15s ease,background-color .15s ease}
 .btn:active{transform:scale(.97)}
 .btn-acc{background:var(--acc);color:var(--ink)}
-.btn-ghost{background:transparent;color:var(--bone);box-shadow:inset 0 0 0 1.5px rgba(243,239,231,.35)}
-.cta-s{background:var(--acc);color:var(--ink)!important;opacity:1!important;padding:8px 15px;border-radius:999px;font-weight:600}
-.hero{background:var(--ink);color:var(--bone);padding:84px 0 96px}
-.hero h1{font-size:clamp(40px,7vw,76px);max-width:15ch}
-.hero h1 em{font-style:normal;color:var(--acc)}
-.hero p.lead{font-size:clamp(17px,2.2vw,20px);max-width:52ch;color:#cfcac0;margin:24px 0 34px}
+.btn-line{background:transparent;color:#fff;box-shadow:inset 0 0 0 1.5px #474c55}.btn-line:hover{box-shadow:inset 0 0 0 1.5px #8a8f98}
+
+.hero{background:var(--ink);color:#fff;padding:76px 0 84px}
+.hero h1{font-size:clamp(38px,6.4vw,68px);max-width:17ch}
+.hero .lead{font-size:clamp(17px,2.1vw,20px);max-width:56ch;color:var(--soft);margin:22px 0 32px}
 .hero .row{display:flex;gap:12px;flex-wrap:wrap}
-.facts{display:flex;gap:28px;flex-wrap:wrap;margin-top:46px;padding-top:26px;border-top:1px solid rgba(243,239,231,.14);font-size:14px;color:#b9b4aa}
-.facts b{display:block;color:var(--bone);font-size:16px}
-section{padding:88px 0}
-.kicker{font-size:13px;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:var(--mute);margin-bottom:12px}
-h2{font-size:clamp(30px,4.4vw,46px);max-width:20ch}
-.sub{color:var(--mute);max-width:56ch;margin:16px 0 0;font-size:17px}
-.problem{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:40px}
-@media(max-width:760px){.problem{grid-template-columns:1fr}}
-.card{background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:26px}
-.card h3{font-size:21px;margin-bottom:8px}
-.card p{margin:0;color:#45443f}
-.card.dark{background:var(--ink2);color:var(--bone);border-color:var(--ink2)}.card.dark p{color:#cfcac0}
-.card ul{margin:12px 0 0;padding-left:18px;color:#45443f}.card.dark ul{color:#cfcac0}
-.steps{counter-reset:s;display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:40px}
-@media(max-width:860px){.steps{grid-template-columns:1fr 1fr}}@media(max-width:520px){.steps{grid-template-columns:1fr}}
-.step{border-top:2px solid var(--ink);padding-top:16px}
-.step h3{font-size:19px;margin-bottom:6px}.step p{margin:0;color:#45443f;font-size:15px}
-.step span{font:600 13px Inter;color:var(--mute)}
-.work{background:var(--bone)}
-.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:40px}
-@media(max-width:860px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:520px){.grid{grid-template-columns:1fr}}
-.demo{display:block;text-decoration:none;background:#fff;border-radius:var(--r);overflow:hidden;border:1px solid var(--line);transition:transform .2s,box-shadow .2s}
-.demo:hover{transform:translateY(-3px);box-shadow:0 14px 30px rgba(21,23,27,.12)}
-.demo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;background:#ddd}
-.demo div{padding:14px 16px 16px}.demo b{display:block;font-size:16px}.demo small{color:var(--mute);font-size:14px}
-.note{font-size:14px;color:var(--mute);margin-top:18px}
-.price{display:grid;grid-template-columns:1.2fr 1fr;gap:16px;margin-top:40px}
-@media(max-width:760px){.price{grid-template-columns:1fr}}
-.amount{font-family:"Bricolage Grotesque";font-size:48px;font-weight:700;line-height:1;margin:8px 0 4px}
-.amount small{font:500 16px Inter;color:inherit;opacity:.7}
+.when{display:grid;grid-template-columns:repeat(3,1fr);gap:0;margin-top:52px;border:1px solid #2b2f37;border-radius:14px;overflow:hidden}
+.when div{padding:18px 20px;border-left:1px solid #2b2f37}.when div:first-child{border-left:0}
+.when b{display:block;font-size:22px;font-family:"Bricolage Grotesque";color:#fff;margin-bottom:2px}
+.when span{font-size:15px;color:var(--soft)}
+@media(max-width:700px){.when{grid-template-columns:1fr}.when div{border-left:0;border-top:1px solid #2b2f37}.when div:first-child{border-top:0}}
+
+section{padding:84px 0}
+h2{font-size:clamp(30px,4.2vw,44px);max-width:22ch}
+.sub{color:var(--mute);max-width:58ch;margin:14px 0 0;font-size:18px}
+
+.split{display:grid;grid-template-columns:1.25fr 1fr;gap:18px;margin-top:38px}
+@media(max-width:800px){.split{grid-template-columns:1fr}}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:26px 26px 22px}
+.panel h3{font-size:21px;margin-bottom:12px}
+.panel.dark{background:var(--ink2);color:#fff;border-color:var(--ink2)}
+.checks{list-style:none;margin:0;padding:0}
+.checks li{padding:9px 0 9px 30px;border-top:1px solid var(--line);position:relative}
+.checks li:first-child{border-top:0}
+.checks li::before{content:"";position:absolute;left:2px;top:15px;width:14px;height:8px;border-left:2px solid var(--ink);border-bottom:2px solid var(--ink);transform:rotate(-45deg)}
+.checks b{font-weight:600}
+.panel.dark .checks li{border-color:#30343c;color:var(--soft)}
+.panel.dark .checks b{color:#fff}
+.panel.dark .checks li::before{border-color:var(--soft)}
+.nots{list-style:none;margin:0;padding:0;color:var(--soft)}
+.nots li{padding:9px 0;border-top:1px solid #30343c}.nots li:first-child{border-top:0}
+
+.process{list-style:none;margin:40px 0 0;padding:0;border-top:1px solid var(--line)}
+.process li{display:grid;grid-template-columns:150px 1fr;gap:24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.process .t{font-weight:600;font-size:15px;color:var(--mute);padding-top:3px}
+.process h3{font-size:21px;margin-bottom:4px}
+.process p{margin:0;color:#3d4046;max-width:62ch}
+@media(max-width:600px){.process li{grid-template-columns:1fr;gap:4px}}
+
+.work{background:var(--white);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px;margin-top:38px}
+@media(max-width:860px){.grid{grid-template-columns:1fr 1fr}}@media(max-width:540px){.grid{grid-template-columns:1fr}}
+.demo{display:block;text-decoration:none;border-radius:14px;padding:8px;border:1px solid var(--line);background:var(--paper);transition:transform .2s ease,box-shadow .2s ease}
+.demo:hover{transform:translateY(-3px);box-shadow:0 14px 28px rgba(18,20,24,.10)}
+.demo img{display:block;width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:6px;background:#dfe1dc}
+.demo div{padding:12px 8px 6px}.demo b{display:block;font-size:17px}.demo small{color:var(--mute);font-size:15px}
+.note{font-size:15px;color:var(--mute);margin-top:20px;max-width:70ch}
+
+.price{display:grid;grid-template-columns:1.2fr 1fr;gap:18px;margin-top:38px}
+@media(max-width:800px){.price{grid-template-columns:1fr}}
+.amount{font-family:"Bricolage Grotesque";font-size:46px;font-weight:700;line-height:1;margin:4px 0 6px}
+.amount small{font:500 16px "Schibsted Grotesk",sans-serif;opacity:.75}
+.panel p{margin:0 0 14px}
+.panel.dark p{color:var(--soft)}
+.compare{margin-top:18px;font-size:16px;color:var(--mute);max-width:70ch}
+.compare b{color:var(--ink)}
+
+.about{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:38px}
+@media(max-width:800px){.about{grid-template-columns:1fr}}
+.proj{display:block;text-decoration:none;background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px}
+.proj:hover{border-color:#b9bdb6}
+.proj h3{font-size:21px;margin-bottom:6px}
+.proj p{margin:0 0 12px;color:#3d4046}
+.proj span{font-size:15px;font-weight:600;text-decoration:underline;text-underline-offset:3px}
+.rules{display:grid;grid-template-columns:repeat(2,1fr);gap:0 28px;margin-top:30px;padding:0;list-style:none}
+.rules li{padding:12px 0;border-top:1px solid var(--line)}
+.rules b{display:block}
+.rules span{color:var(--mute);font-size:16px}
+@media(max-width:700px){.rules{grid-template-columns:1fr}}
+
 details{border-bottom:1px solid var(--line);padding:18px 0}
-summary{cursor:pointer;font-weight:600;font-size:17px;list-style:none;display:flex;justify-content:space-between;gap:16px}
-summary::-webkit-details-marker{display:none}summary::after{content:"+";font-size:22px;line-height:1;color:var(--mute)}
+summary{cursor:pointer;font-weight:600;font-size:18px;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::-webkit-details-marker{display:none}
+summary::after{content:"+";font-size:24px;line-height:1;color:var(--mute)}
 details[open] summary::after{content:"–"}
-details p{margin:10px 0 0;color:#45443f;max-width:65ch}
-.contact{background:var(--ink);color:var(--bone)}
-.contact .sub{color:#cfcac0}
-form{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:34px;max-width:720px}
+details p{margin:10px 0 0;color:#3d4046;max-width:66ch}
+
+.contact{background:var(--ink);color:#fff}
+.contact .sub{color:var(--soft)}
+form{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:32px;max-width:740px}
 @media(max-width:600px){form{grid-template-columns:1fr}}
-label{font-size:13px;color:#b9b4aa;display:block;margin-bottom:6px}
-input,textarea,select{width:100%;border:1px solid #3a3d44;background:var(--ink2);color:var(--bone);border-radius:12px;padding:13px 14px;font:16px Inter}
+label{font-size:15px;color:var(--soft);display:block;margin-bottom:6px}
+input,textarea,select{width:100%;border:1px solid #3a3e46;background:var(--ink2);color:#fff;border-radius:10px;padding:13px 14px;font:16px "Schibsted Grotesk",sans-serif}
 input:focus,textarea:focus,select:focus{outline:2px solid var(--acc);outline-offset:1px;border-color:transparent}
 .full{grid-column:1/-1}textarea{min-height:110px;resize:vertical}
-.legal{font-size:13px;color:#9b968c;line-height:1.5}
+.legal{font-size:14px;color:#a3a7ad;line-height:1.5}
 .legal input{width:auto;margin-right:8px;vertical-align:-2px}
-#ok{display:none;margin-top:18px;color:var(--acc);font-weight:600}
-footer{background:var(--ink);color:#8d8981;font-size:13px;padding:26px 0 34px;border-top:1px solid rgba(243,239,231,.1)}
+#ok{display:none;margin-top:16px;color:var(--acc);font-weight:600}
+footer{background:var(--ink);color:#8e939a;font-size:14px;padding:26px 0 34px;border-top:1px solid #262a31}
 footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
+:focus-visible{outline:2px solid var(--acc);outline-offset:2px}
 @media (prefers-reduced-motion:reduce){*{transition:none!important;scroll-behavior:auto!important}}
 </style>
 </head>
 <body>
+<a class="skip" href="#main">Saltar al contenido</a>
 <header><div class="wrap">
-<a class="logo" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="#e8ff5a" stroke-width="2"><path d="M12 2l8.66 5v10L12 22l-8.66-5V7z"/></svg>HexDrifter</a>
-<nav><a href="#trabajos">Demos</a><a href="#precio">Precio</a><a href="#faq">Dudas</a><a class="cta-s" href="#contacto">Pide tu demo</a></nav>
+<a class="logo" href="#"><svg viewBox="0 0 24 24" fill="none" stroke="#d6ff3d" stroke-width="2" aria-hidden="true"><path d="M12 2l8.66 5v10L12 22l-8.66-5V7z"/></svg>HexDrifter</a>
+<nav aria-label="Principal"><a href="#que-hago">Qué hago</a><a href="#como">Cómo trabajo</a><a href="#trabajos">Demos</a><a href="#precio">Precio</a><a class="nav-cta" href="#contacto">Pide tu demo</a></nav>
 </div></header>
 
-<main>
+<main id="main">
 <section class="hero"><div class="wrap">
-<h1>Webs para negocios de Madrid sur que <em>quieren más clientes</em>.</h1>
-<p class="lead">Bares, peluquerías, talleres y comercios. Te preparo una demo gratis con los datos de tu negocio y, si te gusta, la publico. Sin plantillas genéricas y sin letra pequeña.</p>
-<div class="row"><a class="btn btn-acc" href="#contacto">Quiero mi demo gratis →</a><a class="btn btn-ghost" href="#trabajos">Ver ejemplos</a></div>
-<div class="facts"><div><b>Desde 200 € + IVA</b>pago único</div><div><b>Demo gratis</b>antes de decidir nada</div><div><b>Pinto, Getafe, Valdemoro, Aranjuez…</b>y alrededores</div></div>
-</div></section>
-
-<section><div class="wrap">
-<div class="kicker">El problema</div>
-<h2>Si no tienes web, te buscan y encuentran a otro.</h2>
-<p class="sub">La mayoría de la gente mira el móvil antes de ir a un sitio nuevo. Una ficha de Google sola no cuenta lo que te hace diferente.</p>
-<div class="problem">
-<div class="card"><h3>Hoy</h3><p>Solo una ficha de Maps, algunas fotos de clientes y, como mucho, un Facebook sin actualizar.</p></div>
-<div class="card dark"><h3>Con tu web</h3><ul><li>Tu carta o tus servicios bien presentados</li><li>Horario con "abierto ahora" y botón para llamar o llegar</li><li>Rápida en el móvil y lista para salir en Google</li></ul></div>
+<h1>Webs a medida para bares, peluquerías y talleres del sur de Madrid.</h1>
+<p class="lead">Preparo una demo gratis con los datos de tu negocio. Si te convence, la termino con tus fotos y textos, la publico con tu dominio y la enlazo en tu ficha de Google Maps. Precio cerrado antes de empezar.</p>
+<div class="row"><a class="btn btn-acc" href="#contacto">Pide tu demo gratis</a><a class="btn btn-line" href="#trabajos">Ver demos</a></div>
+<div class="when">
+<div><b>~3 días</b><span>para tener tu demo gratis</span></div>
+<div><b>7–10 días</b><span>hasta publicarla, desde que tengo tus fotos y textos</span></div>
+<div><b>Desde 250 €</b><span>+ IVA, la mitad al empezar y la mitad al entregar</span></div>
 </div>
 </div></section>
 
-<section style="padding-top:0"><div class="wrap">
-<div class="kicker">Cómo funciona</div>
-<h2>Cuatro pasos, y tú solo decides al final.</h2>
-<div class="steps">
-<div class="step"><span>01</span><h3>Hablamos</h3><p>Me paso por tu local o me escribes. Diez minutos bastan.</p></div>
-<div class="step"><span>02</span><h3>Demo gratis</h3><p>Monto una versión con tus datos públicos para que la veas en tu móvil.</p></div>
-<div class="step"><span>03</span><h3>Ajustamos</h3><p>Ponemos tus fotos, tus textos y lo que quieras destacar.</p></div>
-<div class="step"><span>04</span><h3>Publicamos</h3><p>Con tu dominio a tu nombre. La web es tuya.</p></div>
+<section id="que-hago"><div class="wrap">
+<h2>Qué incluye tu web</h2>
+<p class="sub">Lo que un cliente busca en el móvil antes de ir a un sitio nuevo: qué ofreces, cuándo abres y cómo llegar.</p>
+<div class="split">
+<div class="panel"><ul class="checks">
+<li><b>Diseño propio para tu negocio.</b> Nada de plantillas iguales para todos.</li>
+<li><b>Tu carta, servicios o tarifas</b> bien ordenados y fáciles de leer.</li>
+<li><b>Horario con "abierto ahora"</b>, mapa y botones para llamar o llegar.</li>
+<li><b>Pensada primero para el móvil</b> y rápida incluso con mala cobertura.</li>
+<li><b>Lista para Google:</b> títulos, descripción y enlace desde tu ficha de Maps.</li>
+<li><b>Dominio a tu nombre.</b> La web es tuya, no la alquilas.</li>
+</ul></div>
+<div class="panel dark"><h3>Lo que no hago</h3><ul class="nots">
+<li>Tiendas online con cientos de productos.</li>
+<li>Apps para el móvil.</li>
+<li>Prometer "el primero en Google". Nadie puede prometerlo en serio.</li>
+<li>Cuotas escondidas o permanencias.</li>
+</ul></div>
 </div>
+</div></section>
+
+<section id="como" style="padding-top:0"><div class="wrap">
+<h2>Cómo trabajo, paso a paso</h2>
+<p class="sub">Tú solo decides después de ver tu demo. Hasta entonces no pagas nada.</p>
+<ol class="process">
+<li><div class="t">Día 1</div><div><h3>Hablamos</h3><p>Me paso por tu local o me escribes por el formulario. En diez minutos veo qué necesitas y te digo el precio cerrado.</p></div></li>
+<li><div class="t">En unos 3 días</div><div><h3>Te enseño tu demo gratis</h3><p>Una versión real de tu web con tus datos públicos, para que la abras en tu móvil. Si no te convence, no pasa nada.</p></div></li>
+<li><div class="t">Cuando dices que sí</div><div><h3>Pagas la mitad y ajustamos</h3><p>Pongo tus fotos, tu carta o tus tarifas y los textos que quieras. Cambias lo que haga falta antes de publicar.</p></div></li>
+<li><div class="t">7–10 días</div><div><h3>Publicamos</h3><p>Con tu dominio, enlazada desde tu ficha de Google Maps y comprobada en varios móviles. Pagas la otra mitad al verla terminada.</p></div></li>
+<li><div class="t">Después</div><div><h3>Mantenimiento, si lo quieres</h3><p>Cambios de horario, precios o fotos sin que tengas que tocar nada. Mes a mes, sin permanencia.</p></div></li>
+</ol>
 </div></section>
 
 <section class="work" id="trabajos"><div class="wrap">
-<div class="kicker">Demos</div>
-<h2>Así quedan algunas propuestas.</h2>
-<p class="sub">Cada negocio tiene su propio estilo. Pulsa en cualquiera para verla en directo.</p>
+<h2>Demos que he preparado</h2>
+<p class="sub">Cada una está hecha para un negocio concreto, con su estilo y su información. Pulsa para verla en directo.</p>
 <div class="grid">
-<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/el-roble-aranjuez.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/roble-hero.webp" alt="Demo de web para un bar restaurante"><div><b>Bar restaurante</b><small>Aranjuez</small></div></a>
-<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/confiteria-el-valle-getafe.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/valle-hero.webp" alt="Demo de web para una confitería"><div><b>Confitería</b><small>Getafe</small></div></a>
-<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/amanda-bernal-pinto.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/amanda-hero.webp" alt="Demo de web para una peluquería"><div><b>Peluquería</b><small>Pinto</small></div></a>
-<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/estetica-glaucia-sans.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/glaucia-hero.webp" alt="Demo de web para un centro de estética"><div><b>Centro de estética</b><small>San Martín de la Vega</small></div></a>
-<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/talleres-miguel-pinto.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/miguel-hero.webp" alt="Demo de web para un taller de chapa y pintura"><div><b>Chapa y pintura</b><small>Pinto</small></div></a>
-<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/oh-la-lau.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/ohlalau-hero.webp" alt="Demo de web para una pastelería"><div><b>Pastelería y cafetería</b><small>San Martín de la Vega</small></div></a>
+<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/el-lindero.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/lindero-hero.webp" alt="Demo de web para un bar restaurante de San Martín de la Vega"><div><b>Bar restaurante</b><small>San Martín de la Vega</small></div></a>
+<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/amanda-bernal-pinto.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/amanda-hero.webp" alt="Demo de web para una peluquería de Pinto"><div><b>Peluquería</b><small>Pinto</small></div></a>
+<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/talleres-miguel-pinto.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/miguel-hero.webp" alt="Demo de web para un taller de chapa y pintura de Pinto"><div><b>Taller de chapa y pintura</b><small>Pinto</small></div></a>
+<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/estetica-glaucia-sans.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/glaucia-hero.webp" alt="Demo de web para un centro de estética de San Martín de la Vega"><div><b>Centro de estética</b><small>San Martín de la Vega</small></div></a>
+<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/confiteria-el-valle-getafe.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/valle-hero.webp" alt="Demo de web para una confitería de Getafe"><div><b>Confitería</b><small>Getafe</small></div></a>
+<a class="demo" href="https://hexdrifter0.github.io/demos-san-martin/ferreteria-avenida.html"><img loading="lazy" src="https://hexdrifter0.github.io/demos-san-martin/img/ferreteria-hero.webp" alt="Demo de web para una ferretería de San Martín de la Vega"><div><b>Ferretería</b><small>San Martín de la Vega</small></div></a>
 </div>
-<p class="note">Son propuestas de ejemplo preparadas con datos públicos, no webs oficiales ni clientes. <a href="https://hexdrifter0.github.io/demos-san-martin/">Ver todas las demos</a></p>
+<p class="note">Son propuestas preparadas con datos públicos para enseñárselas a cada negocio. No son webs oficiales ni clientes. <a href="https://hexdrifter0.github.io/demos-san-martin/">Ver las 17 demos</a></p>
 </div></section>
 
 <section id="precio"><div class="wrap">
-<div class="kicker">Precio</div>
-<h2>Claro desde el principio.</h2>
+<h2>Precio cerrado antes de empezar</h2>
+<p class="sub">Depende del tamaño de tu negocio y de cuánto contenido lleva: no es lo mismo una carta larga que cuatro servicios.</p>
 <div class="price">
-<div class="card dark"><h3>Tu web</h3><div class="amount">desde 200 € <small>+ IVA</small></div><p>Pago único. El precio final depende de lo que necesites, y lo sabes antes de empezar.</p><ul><li>Diseño propio para tu negocio, no una plantilla</li><li>Carta, servicios, horario, mapa y botones de contacto</li><li>Adaptada al móvil y preparada para Google</li><li>Dominio y web a tu nombre</li></ul></div>
-<div class="card"><h3>Mantenimiento</h3><div class="amount">20 € <small>/ mes</small></div><p>Opcional, mes a mes y sin permanencia.</p><ul><li>Web siempre online</li><li>Cambios pequeños en 48 h: horarios, precios, fotos, carta</li><li>Cuidado de tu ficha de Google</li></ul></div>
+<div class="panel dark"><h3>Tu web</h3><div class="amount">250–390 € <small>+ IVA</small></div><p>Pago único, en dos partes: la mitad al empezar y la otra mitad cuando la ves terminada.</p><ul class="checks">
+<li><b>Todo lo de arriba</b>: diseño, carta o servicios, horario, mapa, contacto.</li>
+<li><b>Publicación y enlace</b> desde tu ficha de Google Maps.</li>
+<li><b>Cambios antes de entregar</b> hasta que te guste.</li>
+</ul></div>
+<div class="panel"><h3>Mantenimiento</h3><div class="amount">15–25 € <small>/ mes</small></div><p>Opcional. Mes a mes, sin permanencia.</p><ul class="checks">
+<li><b>Cambios pequeños</b>: horarios, precios, fotos, carta.</li>
+<li><b>Web siempre online</b> y revisada.</li>
+<li><b>Ayuda con tu ficha</b> de Google.</li>
+</ul></div>
 </div>
+<p class="compare">Para comparar: una agencia suele pedir <b>entre 400 y 900 €</b> por una web así. Con Wix o similares la montas tú y pagas <b>unos 15–35 € al mes</b> mientras la tengas. El dominio cuesta unos 10–15 € al año y va a tu nombre.</p>
+</div></section>
+
+<section id="quien" style="padding-top:0"><div class="wrap">
+<h2>Quién está detrás</h2>
+<p class="sub">Soy HexDrifter, desarrollador del sur de Madrid. Además de webs para negocios, construyo y mantengo software que usa gente real. Así trabajo también en tu web: probado, seguro y sin atajos.</p>
+<div class="about">
+<a class="proj" href="https://hexguard.pages.dev/"><h3>Hexguard</h3><p>Bot de seguridad para Discord que protege servidores frente a ataques y los ayuda a recuperarse.</p><span>Ver Hexguard</span></a>
+<a class="proj" href="https://hexdrifter0.github.io/siege-institute/"><h3>Siege Institute</h3><p>Plataforma web para jugadores de Rainbow Six Siege, con cuentas de usuario y guías, en español e inglés.</p><span>Ver Siege Institute</span></a>
+</div>
+<ul class="rules">
+<li><b>Respondo en menos de 24 horas.</b><span>Por el formulario o en persona.</span></li>
+<li><b>El precio no cambia a mitad.</b><span>Lo sabes antes de empezar.</span></li>
+<li><b>La web y el dominio son tuyos.</b><span>Si un día quieres irte, te los llevas.</span></li>
+<li><b>Tus datos, solo para tu web.</b><span>No se comparten con nadie.</span></li>
+</ul>
 </div></section>
 
 <section id="faq" style="padding-top:0"><div class="wrap">
-<div class="kicker">Dudas</div>
-<h2>Lo que suelen preguntar.</h2>
-<div style="margin-top:28px;max-width:760px">
-<details><summary>¿La demo me compromete a algo?</summary><p>No. La demo es gratis. Si no te convence, no pasa nada.</p></details>
-<details><summary>¿De quién es el dominio?</summary><p>Tuyo. Se registra a tu nombre (cuesta unos 10–15 € al año) y, si algún día cambias de proveedor, te lo llevas.</p></details>
-<details><summary>¿Dónde se aloja la web?</summary><p>En un alojamiento rápido y fiable. Para una web como la tuya normalmente no hay que pagar hosting aparte.</p></details>
+<h2>Lo que suelen preguntar</h2>
+<div style="margin-top:26px;max-width:780px">
+<details><summary>¿La demo me compromete a algo?</summary><p>No. La demo es gratis y no firmas nada. Si no te convence, no pasa nada.</p></details>
+<details><summary>¿Por qué cuesta eso y no menos?</summary><p>Porque está hecha a medida para tu negocio: preparo las fotos y los textos, la publico, la enlazo en tu ficha de Google y la pruebo en varios móviles. Una plantilla barata te la montas tú y la pagas cada mes para siempre.</p></details>
+<details><summary>¿De qué depende el precio exacto?</summary><p>Del contenido: una carta larga, muchos servicios o varias secciones llevan más trabajo que una web sencilla. Te digo el precio cerrado en la primera conversación.</p></details>
+<details><summary>¿Tengo que pagarlo todo de golpe?</summary><p>No. La mitad al empezar y la otra mitad cuando la ves terminada.</p></details>
+<details><summary>¿Hay cuotas obligatorias?</summary><p>No. El alojamiento no tiene coste para una web como la tuya. Solo pagas el dominio, unos 10–15 € al año. El mantenimiento es opcional.</p></details>
+<details><summary>¿De quién es el dominio?</summary><p>Tuyo. Se registra a tu nombre y, si algún día cambias de proveedor, te lo llevas.</p></details>
+<details><summary>¿Cuánto tarda?</summary><p>La demo, unos 3 días. La web terminada, normalmente entre 7 y 10 días desde que tengo tus fotos y textos.</p></details>
 <details><summary>¿Y si quiero cambiar algo después?</summary><p>Con el mantenimiento, los cambios pequeños van incluidos. Sin él, me escribes y te digo el precio antes de hacer nada.</p></details>
-<details><summary>¿Cuánto tarda?</summary><p>Normalmente unos pocos días desde que tengo tus fotos y textos.</p></details>
 </div>
 </div></section>
 
 <section class="contact" id="contacto"><div class="wrap">
-<div class="kicker" style="color:#9b968c">Contacto</div>
-<h2>Pide tu demo gratis.</h2>
-<p class="sub">Dime cómo se llama tu negocio y te preparo una propuesta. Te respondo en menos de 24 horas.</p>
-<!-- WhatsApp Business: añadir aquí el botón cuando haya número -->
+<h2>Pide tu demo gratis</h2>
+<p class="sub">Dime cómo se llama tu negocio y dónde está. Te respondo en menos de 24 horas.</p>
 <form id="f" action="https://api.web3forms.com/submit" method="POST">
 <input type="hidden" name="access_key" value="d636697d-deea-4a72-8ae6-6dfa6433d3e0">
 <input type="hidden" name="subject" value="Nueva solicitud de demo · HexDrifter">
@@ -175,17 +256,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <div><label for="c">Teléfono o email</label><input id="c" name="contacto" required></div>
 <div><label for="t">Tipo de negocio</label><select id="t" name="tipo"><option>Bar o restaurante</option><option>Peluquería o estética</option><option>Taller</option><option>Tienda o comercio</option><option>Otro</option></select></div>
 <div class="full"><label for="m">¿Algo que quieras contarme? (opcional)</label><textarea id="m" name="mensaje"></textarea></div>
-<div class="full legal"><label style="color:inherit"><input type="checkbox" required>Acepto que uses estos datos solo para responderme sobre mi web. No se comparten con nadie y puedes pedir que se borren cuando quieras.</label></div>
-<div class="full"><button class="btn btn-acc" type="submit">Enviar →</button><p id="ok">¡Recibido! Te escribo en menos de 24 horas.</p></div>
+<div class="full legal"><label style="color:inherit"><input type="checkbox" required>Acepto que uses estos datos solo para responderme sobre mi web. No se comparten con nadie y puedo pedir que se borren cuando quiera.</label></div>
+<div class="full"><button class="btn btn-acc" type="submit">Enviar</button><p id="ok" role="status">Recibido. Te escribo en menos de 24 horas.</p></div>
 </form>
 </div></section>
 </main>
 
-<footer><div class="wrap"><span>© 2026 HexDrifter · Webs para negocios locales · Madrid sur</span><span>Los datos del formulario se usan solo para responderte.</span></div></footer>
+<footer><div class="wrap"><span>© 2026 HexDrifter · Webs a medida para negocios del sur de Madrid</span><span>Los datos del formulario se usan solo para responderte.</span></div></footer>
 <script>
 document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=f.querySelector('button');b.disabled=true;b.textContent='Enviando…';
-try{const ac=new AbortController();setTimeout(()=>ac.abort(),15000);const r=await fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f),signal:ac.signal});const j=await r.json();if(j.success==='true'||j.success===true){f.reset();document.getElementById('ok').style.display='block';b.textContent='Enviado ✓'}else throw 0}
-catch(_){b.disabled=false;b.textContent='Enviar →';alert('No se ha podido enviar. Prueba otra vez en un momento.')}});
+try{const ac=new AbortController();setTimeout(()=>ac.abort(),15000);const r=await fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f),signal:ac.signal});const j=await r.json();if(j.success==='true'||j.success===true){f.reset();document.getElementById('ok').style.display='block';b.textContent='Enviado'}else throw 0}
+catch(_){b.disabled=false;b.textContent='Enviar';alert('No se ha podido enviar. Prueba otra vez en un momento.')}});
 </script>
 </body>
 </html>
