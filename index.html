@@ -165,10 +165,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <h2>Pide tu demo gratis.</h2>
 <p class="sub">Dime cómo se llama tu negocio y te preparo una propuesta. Te respondo en menos de 24 horas.</p>
 <!-- WhatsApp Business: añadir aquí el botón cuando haya número -->
-<form id="f" action="https://formsubmit.co/ajax/marcos238gn@gmail.com" method="POST">
-<input type="hidden" name="_subject" value="Nueva solicitud de demo · HexDrifter">
-<input type="hidden" name="_template" value="table">
-<input type="checkbox" name="_honey" style="display:none" tabindex="-1" autocomplete="off">
+<form id="f" action="https://api.web3forms.com/submit" method="POST">
+<input type="hidden" name="access_key" value="d636697d-deea-4a72-8ae6-6dfa6433d3e0">
+<input type="hidden" name="subject" value="Nueva solicitud de demo · HexDrifter">
+<input type="hidden" name="from_name" value="Web HexDrifter">
+<input type="checkbox" name="botcheck" style="display:none" tabindex="-1" autocomplete="off">
 <div><label for="n">Tu nombre</label><input id="n" name="nombre" required autocomplete="name"></div>
 <div><label for="b">Negocio</label><input id="b" name="negocio" required placeholder="Nombre y pueblo"></div>
 <div><label for="c">Teléfono o email</label><input id="c" name="contacto" required></div>
@@ -183,7 +184,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:16px;flex-wrap:wrap}
 <footer><div class="wrap"><span>© 2026 HexDrifter · Webs para negocios locales · Madrid sur</span><span>Los datos del formulario se usan solo para responderte.</span></div></footer>
 <script>
 document.getElementById('f').addEventListener('submit',async e=>{e.preventDefault();const f=e.target,b=f.querySelector('button');b.disabled=true;b.textContent='Enviando…';
-try{const r=await fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f)});const j=await r.json();if(j.success==='true'||j.success===true){f.reset();document.getElementById('ok').style.display='block';b.textContent='Enviado ✓'}else throw 0}
+try{const ac=new AbortController();setTimeout(()=>ac.abort(),15000);const r=await fetch(f.action,{method:'POST',headers:{Accept:'application/json'},body:new FormData(f),signal:ac.signal});const j=await r.json();if(j.success==='true'||j.success===true){f.reset();document.getElementById('ok').style.display='block';b.textContent='Enviado ✓'}else throw 0}
 catch(_){b.disabled=false;b.textContent='Enviar →';alert('No se ha podido enviar. Prueba otra vez en un momento.')}});
 </script>
 </body>
